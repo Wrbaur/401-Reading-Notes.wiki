@@ -17,14 +17,8 @@ We could all use mindset reminders.
 - Assess [your biases](https://codefellows.github.io/common_curriculum/career_coaching/301/bias-assessment.html). If you have done it in the past, now you can identify the areas you have grown in recently. 
 > 1. [Assess Bias Self-Assessment](https://codefellows.github.io/common_curriculum/career_coaching/301/bias-assessment.pdf)
 
-Assignment Instructions
-Read for understanding the assigned resources for this class and watch any assigned videos.
-Skim and bookmark the additional resources provided.
-Add a new page to your reading notes.
-Add a link to this new page under the Table of Contents for this course.
-Complete the reading assignment in your new page by adding notes as follows:
-Begin with a statement addressing why this topic matters as it relates to what you are studying in this module.
-Answer each and every question or prompt presented in the assignment above.
-If there are no questions provided, summarize and explain this topic via an analogy from your previous work or home experience.
-Make a section in your notes titled ## Things I want to know more about, and anytime a question arises in your mind, or something catches your curiosity, note it under this heading.
-If you utilize any content directly from the reading sources, be sure to identify what you are quoting, and cite the source.
+# Assignment 
+
+I've read the article, watched the videos, and taken the quizzes to asses my emotional intelligence and my biases. The common thing is to be aware of the way you approach problems and learning. For many, myself included we need to actively change our mindset as we move forward and set out on tasks. We need to remind ourselves that it takes time. The key takeaway for me is to continue something I've done for a while and say "Yet" this has helped me a lot. I did like the video that pointed out how we compare ourselves and the use of unfortunate and loser to describe people and how envy plays a big role in this.
+
+I've been putting a concerted effort to continue learning more about emotional intelligence and leadership styles so these tests resulted in scores I agree with once I'd completed them. We all have to strive to work harder and practice, to drill and work at something like the first article describes. I will continue to grow through the course and beyond.
