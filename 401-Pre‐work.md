@@ -1,10 +1,10 @@
-## Prep Your Mindset
-- Tasks
+# Prep Your Mindset
+## Tasks
 1. While this is a technology course, success with the deluge of work within depends heavily on the mindset that you bring to the table.
 
 2. With that in mind, this is some prework to get us all on the same page about dealing with difficulty in our lives.
 
-- Note: If you’ve already watched/read/listened to the below before, just take some time and revisit them.
+## Note: If you’ve already watched/read/listened to the below before, just take some time and revisit them.
 We could all use mindset reminders.
 
 - Read [Upgrade Your Technical Skills with Deliberate Practice](https://web.archive.org/web/20160616225417/http://www.happybearsoftware.com/upgrade-your-technical-skills-with-deliberate-practice). (10 minutes)
