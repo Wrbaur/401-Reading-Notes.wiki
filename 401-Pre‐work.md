@@ -5,7 +5,7 @@
 2. With that in mind, this is some prework to get us all on the same page about dealing with difficulty in our lives.
 
 ### Note: If you’ve already watched/read/listened to the below before, just take some time and revisit them. We could all use mindset reminders.
-
+>
 - Read [Upgrade Your Technical Skills with Deliberate Practice](https://web.archive.org/web/20160616225417/http://www.happybearsoftware.com/upgrade-your-technical-skills-with-deliberate-practice). (10 minutes)
 - Watch [Carol Dweck on the Growth Mindset](https://www.ted.com/talks/carol_dweck_the_power_of_believing_that_you_can_improve?language=en). (10 minutes)
 - Watch [Angela Lee Duckworth on Grit](https://www.ted.com/talks/angela_lee_duckworth_grit_the_power_of_passion_and_perseverance). (6 minutes)
