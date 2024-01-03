@@ -13,7 +13,7 @@ We could all use mindset reminders.
 - Watch [Angela Lee Duckworth on Grit](https://www.ted.com/talks/angela_lee_duckworth_grit_the_power_of_passion_and_perseverance). (6 minutes)
 - Watch [Alain de Botton on Redefining Success](https://www.ted.com/talks/alain_de_botton_a_kinder_gentler_philosophy_of_success). (17 minutes)
 - Assess [your emotional intelligence](https://codefellows.github.io/common_curriculum/career_coaching/201/emotional-intelligence-assessment.html). If you have done it in the past, now you can identify the areas you have grown in recently.
-> 1. [Emotional Intelligence self-assessment tool](chrome-extension://efaidnbmnnnibpcajpcglclefindmkaj/https://codefellows.github.io/common_curriculum/career_coaching/201/emotional-intelligence-assessment.pdf)
+> 1. [Emotional Intelligence self-assessment tool](https://codefellows.github.io/common_curriculum/career_coaching/201/emotional-intelligence-assessment.pdf)
 - Assess [your biases](https://codefellows.github.io/common_curriculum/career_coaching/301/bias-assessment.html). If you have done it in the past, now you can identify the areas you have grown in recently. 
 > 1. [Assess Bias Self-Assessment](https://codefellows.github.io/common_curriculum/career_coaching/301/bias-assessment.pdf)
 
