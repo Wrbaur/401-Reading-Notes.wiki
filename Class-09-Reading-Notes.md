@@ -1,9 +1,6 @@
-Public Key Infrastructure (PKI)
-Below you will find reading materials and additional resources that support today’s topic and the upcoming lecture.
+# Public Key Infrastructure (PKI)
 
-Review the Submission Instructions for guidance on completing and submitting this assignment.
-
-Reading & Resources 
+## Reading & Resources 
 - [What is Public Key Infrastructure (PKI)](https://www.ssh.com/pki/)
 - ChatGPT and Bard
 
