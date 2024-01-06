@@ -21,5 +21,5 @@ Reading & Resources
 ## What is the main weakness of the PKI architecture?
 - CA can issue a certificate for any person or computer meaning that while it has some security it is very open still. 
 
-##Videos
+## Videos
 [Prof Messer Security+ PKI Components](https://www.youtube.com/watch?v=3yuad7_bszE)
