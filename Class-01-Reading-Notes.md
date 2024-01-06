@@ -1,7 +1,6 @@
 ## Strategic Policy Development
 
-# Reading
- & Resource [The Ultimate Guide to SOC 2 Compliance](https://www.vendr.com/blog/soc-2-compliance-guide)
+# Reading & Resource [The Ultimate Guide to SOC 2 Compliance](https://www.vendr.com/blog/soc-2-compliance-guide)
 
 # Why is this important for someone in cyber security?
 - This is relevant because many companies and service providers store customer data in the cloud and this is the process of being SOC 2 compliant and how to remain in compliance. 
