@@ -13,7 +13,7 @@
 3. Download Files - Used security credentials to download files from accessible folders.
 
 ## What misconfiguration of AWS components allowed the attacker to access sensitive data?
--the AWS web app Firewall and the permissions. Permissions were too Broad. 
+- The AWS web app Firewall and the permissions. Permissions were too Broad. 
 
 ## What are two of the AWS Governance practices that could have prevented such attack?
 1. Review Access paths - review access paths and permissions 
