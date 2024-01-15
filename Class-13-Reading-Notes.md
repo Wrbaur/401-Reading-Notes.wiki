@@ -14,14 +14,15 @@
 
 # Explain the differences between a forward and a reverse proxy?
 - Forward Proxy 
-a. Placement - Between clients an internet
-b. Function - Client requests for internet sources 
-c. Traffic Flow - Client proxy to internet and reverse 
+A. Placement - Between clients an internet
+B. Function - Client requests for internet sources 
+C. Traffic Flow - Client proxy to internet and reverse 
 D. Use - By passes restrictions, enhances user anonymity, and filters content 
+
 - Reverse Proxy 
-a. Placement - Between Internet clients and origin servers
-b. Function - Intervenes between client requests for origin servers to provide security and control 
-c. Traffic Flow - Client > origin servers and the reverse
+A. Placement - Between Internet clients and origin servers
+B. Function - Intervenes between client requests for origin servers to provide security and control 
+C. Traffic Flow - Client > origin servers and the reverse
 D. Use - SSL Encryption, load balancing, Global server load balancing 
 
 
