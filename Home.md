@@ -11,8 +11,12 @@
 - [Class 08 Data Loss Prevention and Data Classification](https://github.com/Wrbaur/401-Reading-Notes/wiki/Class-08-Reading-Notes)
 - [Class 09 Public Key Infrastructure (PKI)](https://github.com/Wrbaur/401-Reading-Notes/wiki/Class-09-Reading-Notes)
 # Module 03 Security Operations
-
+- [Class 11 - Setting up splunk SIEM](https://github.com/Wrbaur/401-Reading-Notes/wiki/Class-11-Reading-notes)
+- [Class 12 - Log Analysis with Splunk]()
+- [Class 13 - Reconstructing a Cloud Attack with Splunk]()
+- [Class 14 - Intrusion Detection and Prevention Systems (IDS/IPS)]()
 # Module 04 Cloud Security 
+- [Class 16 - Cloud Identity and Access Management]()
 
 # Midterm
 
