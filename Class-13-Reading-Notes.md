@@ -1,13 +1,33 @@
-Readings: Reconstructing a Cloud Attack with Splunk
-Below you will find reading materials and additional resources that support today’s topic and the upcoming lecture.
+# Reconstructing a Cloud Attack with Splunk
 
-Review the Submission Instructions for guidance on completing and submitting this assignment.
+## Reading & Resources 
+- [What is a reverse proxy?](https://www.cloudflare.com/learning/cdn/glossary/reverse-proxy/)
+- ChatGPT & Bard 
 
-Reading
-[What is a reverse proxy?](https://www.cloudflare.com/learning/cdn/glossary/reverse-proxy/)
+# Why does this matter?
+-  These proxies enhance security, they can boost performance, allow for better handling of internet traffic, and can help decision-making for organizations. 
 
-What are the benefits of a forward proxy?
-Explain the differences between a forward and a reverse proxy?
-Explain to your manager why your organization might benefit from implementing a reverse proxy?
-Bookmark and Review
-[A Conversation About REST API](https://gist.github.com/brookr/5977550)
+# What are the benefits of a forward proxy?
+1. Bypass Restrictions 
+2. Content Filtration
+3. Enhanced Anonymity
+
+# Explain the differences between a forward and a reverse proxy?
+- Forward Proxy 
+a. Placement - Between clients an internet
+b. Function - Client requests for internet sources 
+c. Traffic Flow - Client proxy to internet and reverse 
+D. Use - By passes restrictions, enhances user anonymity, and filters content 
+- Reverse Proxy 
+a. Placement - Between Internet clients and origin servers
+b. Function - Intervenes between client requests for origin servers to provide security and control 
+c. Traffic Flow - Client > origin servers and the reverse
+D. Use - SSL Encryption, load balancing, Global server load balancing 
+
+
+# Explain to your manager why your organization might benefit from implementing a reverse proxy?
+- It can provide load balancing for optimal performance, Conceals IP addresses that reduce the risk of attack, Improve user experience with Global load balancing, aids in caching content, and Offloads SSL encryption to the reverse proxy for efficiency. Overall it helps with availability, security and performance of services. Positively impacting user experience. 
+
+
+# Bookmark and Review
+- [A Conversation About REST API](https://gist.github.com/brookr/5977550)
