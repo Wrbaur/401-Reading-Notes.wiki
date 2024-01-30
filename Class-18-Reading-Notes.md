@@ -16,4 +16,4 @@
 - The logs help with troubleshooting with near real-time monitoring that allows for customizable searches. It aids in the visibility of issue identification allowing for quicker resolution. 
 
 ## What capabilities does CloudWatch Anomaly detection have?
-- Continuous metric analyzes, learns, and identifies expected behavior allowing for the detection of anomalies. Allows for proactive monitoring and automated responses to unusual patters. 
+- Continuous metrics analyze, learn, and identify expected behavior allowing for the detection of anomalies. Allows for proactive monitoring and automated responses to unusual patterns.
