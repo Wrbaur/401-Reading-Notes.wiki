@@ -17,6 +17,7 @@
 - [Class 14 - Intrusion Detection and Prevention Systems (IDS/IPS)](https://github.com/Wrbaur/401-Reading-Notes/wiki/Class-14-Reading-Notes)
 # Module 04 Cloud Security 
 - [Class 16 - Cloud Identity and Access Management](https://github.com/Wrbaur/401-Reading-Notes/wiki/Class-16-Reading-Notes)
+- [Class 17 - Cloud Network Security](https://github.com/Wrbaur/401-Reading-Notes/wiki/Class-17-Reading-Notes) 
 
 # Midterm
 
