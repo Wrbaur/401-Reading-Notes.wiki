@@ -18,6 +18,7 @@
 # Module 04 Cloud Security 
 - [Class 16 - Cloud Identity and Access Management](https://github.com/Wrbaur/401-Reading-Notes/wiki/Class-16-Reading-Notes)
 - [Class 17 - Cloud Network Security](https://github.com/Wrbaur/401-Reading-Notes/wiki/Class-17-Reading-Notes) 
+- [Class 18 - AWS Logging and Monitoring](https://github.com/Wrbaur/401-Reading-Notes/wiki/Class-18-Reading-Notes)
 
 # Midterm
 
