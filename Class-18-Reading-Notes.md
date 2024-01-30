@@ -1,10 +1,8 @@
 # Logging and Monitoring
 
 
-## Reading
- & Resources 
+## Reading & Resources 
 - [Introduction to AWS CloudWatch](https://www.citrusconsulting.com/introduction-to-aws-cloudwatch/)
-
 - ChatGPT, Bard, Google
 
 # Why this is important. 
