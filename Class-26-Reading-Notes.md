@@ -3,8 +3,7 @@
 ## Reading & Resoureces 
 - Cyber Threat Analyst: Key Job Skills and Expected Salary](https://www.toolbox.com/security/vulnerability-management/articles/cyber-threat-analyst-key-jobs-and-salary/)
 - Google, Chatgpt, Gemini 
-
--[Tracking, Detecting, and Thwarting PowerShell-based Malware and Attacks](https://www.trendmicro.com/vinfo/us/security/news/cybercrime-and-digital-threats/tracking-detecting-and-thwarting-powershell-based-malware-and-attacks)
+- [Tracking, Detecting, and Thwarting PowerShell-based Malware and Attacks](https://www.trendmicro.com/vinfo/us/security/news/cybercrime-and-digital-threats/tracking-detecting-and-thwarting-powershell-based-malware-and-attacks)
 
 ## Why this is important. 
 - Understanding Cyber Threats is a large portion of what one might encounter in the cyber security field. 
