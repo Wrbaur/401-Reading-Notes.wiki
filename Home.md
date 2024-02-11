@@ -25,6 +25,10 @@
 - [D.E.E.P. Impact - Midterm](https://github.com/D-E-E-P-Impact)
 
 # Module 06 Threat Modeling and Analysis
+- [Class 26 Remote Code Execution](https://github.com/Wrbaur/401-Reading-Notes/wiki/Class-26-Reading-Notes)
+- [Class 27 Persistence]()
+- [Class 28 Log Clearing]()
+- [Class 29 Modeling a Web Application]()
 
 # Module 07 Threat Hunting
 
