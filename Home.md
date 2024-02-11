@@ -22,6 +22,7 @@
 - [Class 19 - Cloud Detective Controls](https://github.com/Wrbaur/401-Reading-Notes/wiki/Class-19-Reading-Notes)
 
 # Midterm
+- [D.E.E.P. Impact - Midterm](https://github.com/D-E-E-P-Impact)
 
 # Module 06 Threat Modeling and Analysis
 
