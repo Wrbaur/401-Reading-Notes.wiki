@@ -1,8 +1,6 @@
 # Malware Detection with YARA Rules
 
-
-## Reading
- & Resources 
+## Reading & Resources 
 - [What Are YARA Rules?](https://archerint.com/what-are-yara-rules/)
 
 - [Threat Hunting using YARA](https://www.geeksforgeeks.org/threat-hunting-using-yara/)
