@@ -22,5 +22,5 @@
 - They both use patters to detect malware, the difference is YARA is more customizable and can detect based on behavior. 
 
 ## Bookmark and Review
--[YARA Rules GitHub Project](https://github.com/Yara-Rules/rules)
+- [YARA Rules GitHub Project](https://github.com/Yara-Rules/rules)
 This project covers the need of a group of IT Security Researchers to have a single repository where different Yara signatures are compiled, classified, and kept as up-to-date as possible, and began as an open source community for collecting Yara rules.
