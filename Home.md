@@ -47,6 +47,10 @@
 - [Class 34 Forensics Investigation with Autopsy](https://github.com/Wrbaur/401-Reading-Notes/wiki/Class-34-Reading-Notes)
 
 # Module 08 Web Application Security 
+- [Class 36 XSS with w3af, DVWA](https://github.com/Wrbaur/401-Reading-Notes/wiki/Class-36-Reading-Notes)
+- [Class 37 Automated AppSec with ZAP]()
+- [Class 38 Attacking Juice Shop with Burp Suite]()
+- [Class 39 SQLi with Burp Suite, WebGoat]()
 
 # Module 09 Penetration Testing
 
