@@ -1,7 +1,6 @@
 # Automated AppSec with ZAP
 
-## Reading
- & Resource 
+## Reading & Resource 
 - [Getting Started with Zed Attack Proxy](https://www.zaproxy.org/getting-started/)
 - ChatGPT, Google, Gemini
 
@@ -26,4 +25,4 @@
 - AJAX SPIDER: Thorough exploration of AJAX-Heavy web apps. 
 
 ## Bookmark and Review
--[Python Tools for Cyber](https://hackersonlineclub.com/python-tools/)
+- [Python Tools for Cyber](https://hackersonlineclub.com/python-tools/)
