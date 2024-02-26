@@ -1,7 +1,6 @@
 # XSS with w3af, DVWA
 
-## Reading
- & Resources 
+## Reading & Resources 
 - [Cross-site scripting](https://portswigger.net/web-security/cross-site-scripting)
 - ChatGPT, Google, Gemini 
 
