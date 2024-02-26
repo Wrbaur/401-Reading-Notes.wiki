@@ -30,4 +30,4 @@
 - Educate Users: Educate users about the risks of XSS and encourage them to use browsers with built-in XSS protection. 
 
 ## Bookmark and Review
--[Security Report for In-Production Web Applications](https://www.rapid7.com/globalassets/_pdfs/whitepaperguide/rapid7-tcell-application-security-report.pdf)
+- [Security Report for In-Production Web Applications](https://www.rapid7.com/globalassets/_pdfs/whitepaperguide/rapid7-tcell-application-security-report.pdf)
