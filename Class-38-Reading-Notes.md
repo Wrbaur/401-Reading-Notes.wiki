@@ -1,9 +1,7 @@
 # Attacking Juice Shop with Burp Suite
 
-## Reading
- & Resources 
+## Reading & Resources 
 - [What is Burp Suite?](https://www.technipages.com/what-is-burp-suite)
-
 - ChatGPT, Google, Gemini
 
 ## Why this is important. 
