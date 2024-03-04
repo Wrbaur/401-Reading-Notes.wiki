@@ -16,7 +16,7 @@
 - Pen-testing is a proactive approach to security. It helps by identifying vulnerabilities and then allows for mitigation of those by identifying them and allowing for correction before exploitation. It also provides a look at the state of the effectiveness of current security measures and will help prioritize any changes, improvements, or investments that may be needed in the future. 
 
 ## Videos
--[Watch hackers break into the US power grid](https://www.youtube.com/watch?v=pL9q2lOZ1Fw&ab_channel=TechInsider)
+- [Watch hackers break into the US power grid](https://www.youtube.com/watch?v=pL9q2lOZ1Fw&ab_channel=TechInsider)
 
 # Bookmark and Review
--[An Introduction To Open Source Intelligence (OSINT) Gathering](https://www.secjuice.com/introduction-to-open-source-intelligence-osint/)
+- [An Introduction To Open Source Intelligence (OSINT) Gathering](https://www.secjuice.com/introduction-to-open-source-intelligence-osint/)
