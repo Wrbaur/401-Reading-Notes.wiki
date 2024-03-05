@@ -22,7 +22,7 @@
 
 6. Pass-the-cache: This technique involves extracting cached login data from Mac/UNIX/Linux systems, allowing an attacker to authenticate to these systems without knowing the actual password.
 
-## What are four ways we can defend against Mimikatz attacks. Explain how two of the mitigations can stop Mimikatz.
+## What are four ways we can defend against Mimikatz attacks? Explain how two of the mitigations can stop Mimikatz.
 1. Restrict admin privileges: By limiting admin privileges to only users who need them, you reduce the likelihood of attackers gaining access to sensitive credentials and escalating privileges.
 
 2. Disable password-caching: Windows caches password hashes that were recently used, making them a target for Mimikatz. By disabling this feature or configuring it to cache zero recent passwords, you make it harder for attackers to obtain credentials.
