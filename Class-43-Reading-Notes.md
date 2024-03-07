@@ -23,4 +23,4 @@
 
 ## How does encryption protect traffic against sniffing attacks?
 - Encryption converts data into a secure format, this data can only be read by someone who has the decryption key
-- This will protect data even if its intercepted because the data won't appear how it should. 
+- This will protect data even if it's intercepted because the data won't appear how it should. 
