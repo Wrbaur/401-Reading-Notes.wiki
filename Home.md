@@ -55,6 +55,7 @@
 # Module 09 Penetration Testing
 - [Class 41 Reconnaissance](https://github.com/Wrbaur/401-Reading-Notes/wiki/Class-41-Reading-Notes)
 - [Class 42 Pass the Has with Mimikats](https://github.com/Wrbaur/401-Reading-Notes/wiki/Class-42-Reading-Notes)
+- [Class 43 Sniffing and evasion](https://github.com/Wrbaur/401-Reading-Notes/wiki/Class-43-Reading-Notes)
 
 
 # Final Project
